@@ -12097,6 +12097,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "1.15V"
+		(exclude_from_sim no)
+		(at 351.536 163.576 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1da86c7e-7db5-4fb4-ad19-423f7792e8fa")
+	)
 	(text "X"
 		(exclude_from_sim no)
 		(at 324.612 63.754 0)
@@ -12136,6 +12146,16 @@
 			)
 		)
 		(uuid "9fc03dbf-2984-46e3-94bf-2b8a0133b699")
+	)
+	(text "1.15V"
+		(exclude_from_sim no)
+		(at 106.934 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "acdbe13c-56a7-435f-a3a8-0d181d9f6a86")
 	)
 	(text "DDR RAM"
 		(exclude_from_sim no)

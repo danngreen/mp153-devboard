@@ -16261,7 +16261,7 @@
 	)
 	(text "3V3"
 		(exclude_from_sim no)
-		(at 209.55 123.19 0)
+		(at 274.828 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
