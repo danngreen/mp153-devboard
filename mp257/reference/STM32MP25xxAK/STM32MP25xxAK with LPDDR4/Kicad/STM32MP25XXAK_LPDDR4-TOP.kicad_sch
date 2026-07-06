@@ -1,0 +1,1824 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3070c309-ea57-47fd-8600-cc122f9a6104")
+	(paper "A3")
+	(title_block
+		(title "STM32MP25XXAK-TOP")
+		(date "Not used")
+		(rev "Not used")
+		(company "STMicroelectronics")
+	)
+	(lib_symbols)
+	(text "Reference:"
+		(exclude_from_sim no)
+		(at 354.33 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "006eb0ed-f802-4843-86c1-1b6ed687462c")
+	)
+	(text "Project:"
+		(exclude_from_sim no)
+		(at 318.262 289.1282 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3126bd59-e56b-48f2-80ed-b8232cc9b10e")
+	)
+	(text "Size:"
+		(exclude_from_sim no)
+		(at 318.262 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "340aa048-383c-4250-a300-998d3cd74d0b")
+	)
+	(text "of"
+		(exclude_from_sim no)
+		(at 364.49 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44b3674c-5a01-4b4b-b21b-21a1f97e459d")
+	)
+	(text "Sheet:"
+		(exclude_from_sim no)
+		(at 354.33 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "540ba40f-9e2b-49dd-8c88-c9a6867436aa")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 330.2 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64736f25-bcc8-47b8-bcb9-0146b9793cd7")
+	)
+	(text "Revision:"
+		(exclude_from_sim no)
+		(at 318.262 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "694c20a6-2c1b-4e19-8eed-deb8ecbe3066")
+	)
+	(text "${BOARD_PCB_REVISION}"
+		(exclude_from_sim no)
+		(at 328.422 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83dfb892-8d87-4628-ad8c-aa53d66763f7")
+	)
+	(text "A3"
+		(exclude_from_sim no)
+		(at 323.342 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a27896a6-e49a-46ba-885d-87c6cf5a2977")
+	)
+	(text "Title:"
+		(exclude_from_sim no)
+		(at 318.262 286.5882 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a284c619-cecf-4d54-a038-43d4f07e5e2c")
+	)
+	(text "${VARIANTNAME}"
+		(exclude_from_sim no)
+		(at 326.39 291.6682 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae8b92c5-4691-4497-86ab-353ac571ed7f")
+	)
+	(text "${BOARD_ASSEMBLY_REVISION}"
+		(exclude_from_sim no)
+		(at 330.962 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5756919-da8c-4e41-882a-6edb4c1a2c80")
+	)
+	(text "${##}"
+		(exclude_from_sim no)
+		(at 367.792 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3dd96c3-4ff5-4d6d-a7e6-93f45e843d16")
+	)
+	(text "${BOARD_DOCUMENT_DATE}"
+		(exclude_from_sim no)
+		(at 337.058 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4640bb0-d4c2-49c0-a32f-19e0db4a4222")
+	)
+	(text "${TITLE}"
+		(exclude_from_sim no)
+		(at 324.104 286.5882 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4962925-a2e5-4bd2-b024-cf6348da95a7")
+	)
+	(text "Date:"
+		(exclude_from_sim no)
+		(at 331.216 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd5c322d-fa41-4aee-98de-216290aa018a")
+	)
+	(text "${BOARD_NAME}"
+		(exclude_from_sim no)
+		(at 326.136 289.1282 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3e4a571-3179-4dd0-a356-f8cbdce3b725")
+	)
+	(text "Variant:"
+		(exclude_from_sim no)
+		(at 318.262 291.6682 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e52ac004-3086-4923-8c13-a776b143ebc5")
+	)
+	(text "${BOARD_REFERENCE}"
+		(exclude_from_sim no)
+		(at 365.252 294.2082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6cccd92-e680-4c37-a364-f31955e33132")
+	)
+	(text "${#}"
+		(exclude_from_sim no)
+		(at 361.188 297.0022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa6b1549-d266-4b32-8ad9-ce86151f6de2")
+	)
+	(junction
+		(at 182.88 91.2622)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "721970e6-f612-48de-8a92-fff595c49178")
+	)
+	(wire
+		(pts
+			(xy 147.32 70.9422) (xy 190.5 70.9422)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07fae084-0677-4074-a586-deaebb7be383")
+	)
+	(wire
+		(pts
+			(xy 147.32 73.4822) (xy 190.5 73.4822)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cdc78ed-43b9-4d85-bb01-1b553ad4bf60")
+	)
+	(polyline
+		(pts
+			(xy 378.46 284.3022) (xy 378.46 297.0022)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "314835fc-d325-4ff8-b816-0468a98326a5")
+	)
+	(polyline
+		(pts
+			(xy 393.7 284.3022) (xy 317.5 284.3022)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "418a7708-6c42-45cf-8a20-2b19ff6748f6")
+	)
+	(wire
+		(pts
+			(xy 182.88 91.2622) (xy 190.5 91.2622)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "499216eb-0b2a-41f4-831b-bb74760379f9")
+	)
+	(polyline
+		(pts
+			(xy 317.5 284.3022) (xy 317.5 297.0022)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "51245d24-2290-4cfb-8ea9-928975c558cf")
+	)
+	(polyline
+		(pts
+			(xy 317.5 291.9222) (xy 378.46 291.9222)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "547ae9d5-35a9-40a0-88f1-c4f8b20337b7")
+	)
+	(polyline
+		(pts
+			(xy 317.5 289.3822) (xy 378.46 289.3822)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "5ea9ed5f-fec3-40c2-865c-36221e6d4b35")
+	)
+	(wire
+		(pts
+			(xy 243.84 228.4222) (xy 274.32 228.4222)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7caeed2f-3e16-417b-aa3b-351692590b94")
+	)
+	(wire
+		(pts
+			(xy 182.88 238.5822) (xy 243.84 238.5822)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d7b3df6-00b9-42b3-98bd-524b2a2aab99")
+	)
+	(wire
+		(pts
+			(xy 190.5 83.6422) (xy 147.32 83.6422)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f664a1a-c2bf-43b3-b584-a24595a20e33")
+	)
+	(polyline
+		(pts
+			(xy 330.2 294.4622) (xy 330.2 297.0022)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "82788bf3-0029-496e-9469-7054e5d9f4b5")
+	)
+	(wire
+		(pts
+			(xy 147.32 78.5622) (xy 190.5 78.5622)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "899e9bde-f470-4ba4-b2a5-c933ee669ad8")
+	)
+	(wire
+		(pts
+			(xy 190.5 93.8022) (xy 147.32 93.8022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99598197-31da-4bd6-ac1e-8b4578d149a3")
+	)
+	(polyline
+		(pts
+			(xy 317.5 294.4622) (xy 378.46 294.4622)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "a16e53b6-cb82-4faf-9351-fd3578269629")
+	)
+	(wire
+		(pts
+			(xy 243.84 238.5822) (xy 243.84 228.4222)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa924959-624a-47a2-a092-a0b3c59c400a")
+	)
+	(wire
+		(pts
+			(xy 147.32 91.2622) (xy 182.88 91.2622)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0ee5a30-67b1-450c-a849-3b64569e8484")
+	)
+	(wire
+		(pts
+			(xy 147.32 76.0222) (xy 190.5 76.0222)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c22e0526-e263-4ac1-b339-f71e334aeece")
+	)
+	(wire
+		(pts
+			(xy 182.88 91.2622) (xy 182.88 238.5822)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5380b4d-3ee9-4257-a0fb-6c3cc735f0a1")
+	)
+	(polyline
+		(pts
+			(xy 353.06 291.9222) (xy 353.06 297.0022)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "dd41da72-81ba-4f03-bdf2-a2b69bc8681e")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.1822) (xy 190.5 86.1822)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e36e34e7-4a95-48bb-8f71-1a79d078a723")
+	)
+	(polyline
+		(pts
+			(xy 378.46 286.8422) (xy 317.5 286.8422)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "e543f443-268e-4268-87d5-a4e0ac066c5b")
+	)
+	(bus
+		(pts
+			(xy 236.22 225.8822) (xy 274.32 225.8822)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "f8656bfb-3235-4224-9e63-1be6b129258a")
+	)
+	(image
+		(at 386.041 290.6522)
+		(scale 0.919232)
+		(uuid "1355ce52-8f2a-4e45-95d2-a8f468c7efcf")
+		(data "Qk3WtwAAAAAAADYAAAAoAAAAlgAAAGgAAAABABgAAAAAAAAAAADpJAAA6SQAAAAAAAAAAAAA/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//5RIwxQIRVRIwyTdG38//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//lEjDFEjDFAhFXxZTVEjDFEjDFEjDPz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+USMMUSMM/P/+/P/+/P/+/P/+/P/+Wi8lUSMM/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//5RIwzn4uX8//78//78//78//78//78//5QIRVRIwz8//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//t+nat+nat+nat+nat+navz/"
+			"/t+nat+nat+nat+nat+navz//vfp3N+nat+nat+nat+navz//vz//vz//vz//vz//t+nat+nat+n"
+			"at+nat+navz//vz//vz//vz//vz//vz//t+nat+navDUtPz//vz//vz//vz//vz//vz//lAhFVAh"
+			"FVEjDFAhFVEjDPz//lEjDFEjDPz//vz//vz//vz//nxZTVEjDFEjDFEjDFAhFfz//lAhFVAhFfz/"
+			"/vz//vz//vz//lAhFVAhFVEjDFAhFVAhFfz//lAhFVAhFfz//vz//lEjDPz//vz//vz//vz//vz/"
+			"/vz//lAhFfz//vz//vz//vz//vz//vz//lEjDPz//vz//vz//vz//rytqFEjDFEjDFEjDFAhFZN0"
+			"bfz//vz//vz//vz//lAhFVEjDPz//vz//vz//vz//vz//vz//lEjDPz//vz//vz//vz//lAhFaWQ"
+			"ifz//vz//vz//vz//vz//qWQiVEjDFEjDFEjDFAhFaWQifz//vz//vz//vz//vz//vz//vz//lEj"
+			"DFEjDFEjDFEjDFAhFfz//lAhFVAhFfz//vz//gAA/P/+/P/+/P/+/P/+36dq/P/+/P/+/P/+/P/+"
+			"/P/+36dq/P/+/P/+/P/+/P/+/P/+36dq36dq/P/+/P/+/P/+/P/+8NS036dq4a92/P/+/P/+/P/+"
+			"36dq36dq/P/+/P/+/P/+/P/+36dq36dq36dq36dq/P/+/P/+/P/+/P/+Wi8lUSMMUCEV/P/+/P/+"
+			"/P/+USMMUCEVUSMMUSMM/P/+/P/+/P/+USMMUSMMk3Rt/P/+/P/+k3RtUCEVUCEVUSMM/P/+/P/+"
+			"9fLtUSMMUSMM/P/+/P/+/P/+UCEVUSMMUSMMUSMM/P/+/P/+USMM/P/+/P/+/P/+/P/+/P/+/P/+"
+			"UCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEV/P/+/P/+/P/+UCEVUCEVpZCJ/P/+/P/+5+LlUSMMUCEV"
+			"/P/+/P/+/P/+UCEVUSMM/P/+/P/+/P/+/P/+/P/+/P/+USMM/P/+/P/+/P/+/P/+USMMpZCJ/P/+"
+			"/P/+/P/+/P/+USMMUCEVZD0z/P/+/P/+0sfHUCEVUCEV/P/+/P/+/P/+/P/+UCEVUCEVZD0z/P/+"
+			"/P/+/P/+USMMUSMMUCEVUSMM/P/+/P/+AAD8//78//78//78//7fp2r8//78//78//78//78//7f"
+			"p2r8//78//78//78//78//7fp2rfp2r8//78//78//78//7fp2rz6+L8//78//78//78//78//7f"
+			"p2rfp2r8//78//78//736dzfp2rfp2rfp2r8//78//78//78//5QIRVuTED8//78//78//78//78"
+			"//5QIRVQIRVQIRX8//78//78//5QIRXSx8f8//78//78//78//5aLyVRIwxQIRX8//78//5RIwxQ"
+			"IRX8//78//78//78//78//5QIRVRIwxRIwz8//78//5RIwz8//78//78//78//78//78//5RIwz8"
+			"//78//78//78//78//78//5QIRX8//78//5aLyVRIwz8//78//78//78//78//78//5RIwxQIRX8"
+			"//78//5QIRVRIwz8//78//78//78//78//78//5RIwz8//78//78//78//5RIwylkIn8//78//78"
+			"//7Sx8dQIRX8//78//78//78//78//78//5QIRVQIRX8//78//7g1tVRIwz8//78//78//78//78"
+			"//78//5QIRVRIwxRIwz8//78//4AAPz//vz//vz//vz//t+navz//vz//vz//vz//vz//t+navz/"
+			"/vz//vz//vz//vz//t+nat+navz//vz//vz//t+nat+navz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//lEjDFAhFfz//vz//vz//vz//vz//vz//vz/"
+			"/lAhFVAhFfz//vz//vz//lEjDPz//vz//vz//vz//vz//vz//lEjDFAhFfz//mQ9M1AhFfz//vz/"
+			"/vz//vz//vz//vz//vz//lAhFVAhFfz//vz//lAhFfz//vz//vz//vz//vz//vz//lEjDPz//vz/"
+			"/vz//vz//vz//vz//lAhFfz//vz//lAhFVAhFfz//vz//vz//vz//vz//vz//p2EeFAhFfz//vz/"
+			"/lAhFVEjDPz//vz//vz//vz//vz//vz//lEjDPz//vz//vz//vz//lEjDKWQifz//vz//vz//lEj"
+			"DGQ9M/z//vz//vz//vz//vz//vz//vz//lAhFfz//vz//lEjDFAhFfz//vz//vz//vz//vz//vz/"
+			"/vz//lEjDFAhFfz//vz//gAA/P/+/P/+/P/+/P/+36dq/P/+/P/+/P/+/P/+/P/+36dq/P/+/P/+"
+			"/P/+/P/+/P/+36dq36dq/P/+/P/+/P/+36dq36dq/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+USMM0sfH/P/+/P/+/P/+/P/+/P/+/P/+/P/+UCEV"
+			"UCEV/P/+/P/+/P/+UCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEVUSMM/P/+UCEVUCEV/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+USMMUCEV/P/+/P/+UCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEV/P/+/P/+/P/+"
+			"/P/+/P/+/P/+USMM/P/+/P/+UCEV/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+UCEV"
+			"UCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEV/P/+/P/+/P/+/P/+UCEVpZCJ/P/+/P/+/P/+UCEV/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+UCEV/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"USMMUCEV/P/+/P/+AAD8//78//78//78//7fp2r8//78//78//78//78//7fp2r8//78//78//78"
+			"//78//7fp2rfp2r8//78//78//7fp2rfp2rfp2rfp2rfp2rfp2rfp2rfp2rfp2rfp2rw1LT8//78"
+			"//78//78//78//78//78//78//78//5RIwz8//78//78//78//78//78//78//78//5RIwxQIRX8"
+			"//78//78//5QIRX8//78//78//78//78//78//5QIRVRIwz8//5RIwxRIwz8//78//78//78//78"
+			"//78//78//5QIRVRIwz8//78//5RIwz8//78//78//78//78//78//5QIRX8//78//78//78//78"
+			"//78//5RIwz8//78//5QIRVQIRVRIwxQIRVRIwxRIwxQIRVRIwxRIwxRIwz8//78//5QIRVQIRX8"
+			"//78//78//78//78//78//5RIwz8//78//78//78//5QIRWlkIn8//78//78//5QIRVRIwxQIRVQ"
+			"IRVQIRVQIRVRIwxRIwxRIwxRIwz8//78//5QIRX8//78//78//78//78//78//78//78//5QIRVR"
+			"Iwz8//78//4AAPz//vz//vz//vz//t+navz//vz//vz//vz//vz//t+navz//vz//vz//vz//vz/"
+			"/t+nat+navz//vz//vz//t+nat+navz//vz//vz//vz//vz//vz//vz//t+navz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//lAhFVovJfz//vz//vz//vz//vz//vz//vz//lAhFVEjDPz//vz/"
+			"/vz//lAhFfz//vz//vz//vz//vz//vz//lAhFVAhFfz//lAhFVAhFfz//vz//vz//vz//vz//vz/"
+			"/vz//lAhFVAhFfz//vz//lAhFdLHx/z//vz//vz//vz//vz//lAhFfz//vz//vz//vz//vz//vz/"
+			"/lAhFfz//vz//lEjDPz//vz//vz//vz//vz//vz//vz//vz//lEjDPz//vz//lEjDFAhFfz//vz/"
+			"/vz//vz//vz//vz//lAhFfz//vz//vz//vz//lAhFaWQifz//vz//vz//lAhFfz//vz//vz//vz/"
+			"/vz//vz//vz//vz//lAhFfz//vz//lEjDIVnX/z//vz//vz//vz//vz//vz//vz//lAhFVAhFfz/"
+			"/vz//gAA/P/+/P/+/P/+/P/+36dq/P/+/P/+/P/+/P/+/P/+36dq/P/+/P/+/P/+/P/+/P/+36dq"
+			"36dq/P/+/P/+/P/+9+nc36dq/P/+/P/+/P/+/P/+/P/+/P/+4a9236dq/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+USMMUSMM/P/+/P/+/P/+/P/+/P/+/P/+/P/+UCEVUSMM/P/+/P/+/P/+"
+			"UCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEVUSMM/P/+/P/+UCEV/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"UCEVUCEV/P/+/P/+USMMUSMM/P/+/P/+/P/+/P/+/P/+USMM5+Ll/P/+/P/+/P/+/P/+Wi8lUSMM"
+			"/P/+/P/+USMMUCEV/P/+/P/+/P/+/P/+/P/+/P/+UCEVUCEV/P/+/P/+UCEVUSMM/P/+/P/+/P/+"
+			"/P/+/P/+/P/+USMM/P/+/P/+/P/+/P/+USMMpZCJ/P/+/P/+/P/+UCEVUCEV/P/+/P/+/P/+/P/+"
+			"/P/+/P/+USMMUSMM/P/+/P/+USMMUCEV/P/+/P/+/P/+/P/+/P/+/P/+9fLtUSMMUSMM/P/+/P/+"
+			"AAD8//78//78//78//7fp2r8//78//78//78//78//7fp2r8//78//78//78//78//7fp2rfp2r8"
+			"//78//78//78//7fp2rfp2r8//78//78//78//7fp2rfp2r8//78//78//78//78//78//78//78"
+			"//78//78//78//78//5QIRVRIwz8//78//78//78//78//5RIwxQIRVRIwz8//78//78//5QIRX8"
+			"//78//78//78//78//78//5QIRVQIRX8//78//5QIRVRIwz8//78//78//78//78//5QIRVRIwxQ"
+			"IRX8//78//5QIRVQIRX8//78//78//78//5QIRVRIwxRIwz8//78//78//78//5RIwx8WU38//78"
+			"//78//5RIwxQIRX8//78//78//78//5aLyVRIwz8//78//78//5RIwxRIwxQIRX8//78//78//78"
+			"//5QIRVRIwz8//78//78//78//5RIwylkIn8//78//78//78//5RIwxQIRX8//78//78//78//5R"
+			"IwxQIRX8//78//78//78//5RIwxRIwz8//78//78//78//78//5QIRVQIRVRIwz8//78//4AAPz/"
+			"/vz//vz//vz//t+navz//vz//vz//t+nat+nat+navz//vz//vz//vfp3N+nat+nat+nat+navz/"
+			"/vz//vz//vz//t+nat+nat+nat+nat+nat+navz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//lEjDFEjDFAhFVEjDFAhFVEjDFAhFVEjDFAhFfz//vz//vz//lEjDPz//vz/"
+			"/vz//vz//vz//vz//lAhFVEjDPz//vz//vz//lEjDFAhFVEjDFAhFVAhFVEjDFEjDFEjDFAhFfz/"
+			"/vz//lEjDFEjDFEjDFAhFVAhFVAhFVAhFfz//lAhFVEjDFEjDFEjDFEjDFEjDPz//vz//vz//vz/"
+			"/vz//lEjDFEjDFAhFVAhFVAhFVEjDPXy7fz//vz//vz//lAhFVEjDFEjDFAhFVAhFVAhFVAhFVEj"
+			"DPz//vz//vz//lAhFVAhFVEjDFAhFVAhFVAhFfz//vz//vz//lAhFVEjDFAhFVAhFVAhFVEjDJN0"
+			"bfz//vz//vz//vz//vz//lAhFVEjDFAhFVAhFVEjDFAhFVovJVEjDFAhFfz//vz//gAA/P/+/P/+"
+			"/P/+/P/+36dq/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+36dq36dq/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+USMMUCEVUCEV/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+UCEVUCEVUCEV/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+USMMUSMMybq1/P/+/P/+/P/+4NbVUCEVUCEV/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+ybq1USMMUSMMnYR4/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+vK2oUSMMUSMM9fLt/P/+/P/+"
+			"/P/+/P/+/P/+/P/+UCEVpZCJ/P/+/P/+/P/+/P/+/P/+/P/+5+LlUSMMUSMMpZCJ/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+9fLtUSMMUSMMWi8l/P/+/P/+UCEVUSMM/P/+/P/+AAD8//78//78//78"
+			"//7fp2r8//78//78//78//78//78//78//78//78//78//78//7fp2rfp2r8//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//5RIwylkIn8//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//5RIwxRIwz8//78//4AAPz//vz//vz//vz//t+n"
+			"avz//vz//vz//vz//vz//t+navz//vz//vz//vz//vz//t+nat+navz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//lAhFaWQifz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//lAhFVEjDPz//vz//gAA/P/+/P/+36dq36dq36dq/P/+"
+			"/P/+/P/+/P/+/P/+36dq/P/+/P/+/P/+/P/+/P/+/P/+36dq36dq8NS0/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"UCEVpZCJ/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+USMMUSMM/P/+/P/+AAD8//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9"
+			"gWM9gWM9gWM9p5F+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM9gWM96+jj/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//7FsKiBYz2BYz1wUTRwUTRyUjVyUjVyUjVyUjVzVDZzVDZzVDZzVi9zVDZ0VTh0VTh0"
+			"VTh5Wj2BYz2BYz38//78//78//78//78//78//78//78//78//78//78//78//78//6RcFSBYz14"
+			"WjR5Wj15Wj14WjR4WDt4WDt7XDZ9XzmBYz2BYz2BYz2BYz2BYz38//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//oFjPYFjPXJSNXJSNXJSNXJSNXNUNnNWL3NUNnRVOHRVOHhYO3hYO3hYO3hYO3hY"
+			"O4FjPYFjPfz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//oFjPXlaPX5a"
+			"Nn5aNnlaPXlaPXhaNHhaNHlaPXlaPXlaPXlaPXlaPYFjPYFjPYFjPfz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+gWM9gWM9clI1c1Q2c1Yvc1Q2dFU4dFU4eFg7eFg7eFg7eFg7eFg7eFg7eFg7eFg7"
+			"gWM99fLt/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+gWM9gWM9gF0vgF0v"
+			"eVo9gF0veVo9gF0veVo9eVo9eVo9eVo9eVo9eVo9eFo0gWM9gWM9/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//6BYz2BYz10VTh4WDt0VTh4WDt4WDt4WDt4WDt4WDt4WDt4WDt4WDt4WjR4WjSBYz2B"
+			"Yz38//78//78//78//78//78//78//78//78//78//78//78//78//78//6BYz2BXDmBXDmBXDmA"
+			"XS+BXDmBXDmBXDmBXDmAXS+BXDl7XDaBXDl5Wj2AXS97XDZ7XDZ4WjT8//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//oFjPYFjPXRVOHhaNHhYO3haNHhYO3hYO3hYO3laPXhaNH5aNn5aNnhaNHlaPYFjPfz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//oFjPYFjPYFcOYFcOYRgM4Fc"
+			"OYRgM4FcOYRgM4FcOYFcOYBdL4BdL4BdL4BdL4BdL3tcNnNWL3BTK/z//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+2c/OgWM9eFg7eFo0eFg7eFo0eFg7eFo0flo2flo2eVo9eVo9gF0vgVw5e1w2gWM9gWM9/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+2c/OgWM9hGAzhGAzhGAzhGAzg147"
+			"g147hGAzhGAzhGAzg147hGAzhGAzhGAzhGAzgVw5gVw5bVAoZk0s/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//6BYz2BYz14WjR5Wj15Wj15Wj15Wj1+WjaAXS97XDaBXDmAXS+BXDmBXDl9XzmBYz38//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//6BYz19XzmEYDOEYDOEYDOEYDOEYDOE"
+			"YDODXjuEYDODXjuEYDOEYDODXjuEYDOEYDOEYDOBXDltUCj18u38//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/oFjPXhaNHlaPXlaPXlaPYBdL4FcOYFcOYFcOYFcOYFcOYRgM4RgM4NeO4FjPaOKdfz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//oFjPYFjPYViNYNeO4NeO4ViNYRgM4RgM4Vi"
+			"NYViNYRgM4NeO4RgM4RgM4NeO4RgM4RgM4RgM3BTK3NWL/z//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+gWM9"
+			"gWM9gF0vgF0vgVw5gVw5gVw5hGAzhGAzhGAzg147g147g147hGAzgWM9gWM9/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+gWM9hWI1h2M2h2M2hWI1hWI1hmE+hWI1hWI1"
+			"hWI1hWI1hWI1hGAzhWI1hWI1hGAzhGAzg147gF0vhWI1/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//6BYz2B"
+			"XDmAXS+BXDmEYDOEYDOEYDOEYDODXjuEYDOEYDOFYjWEYDOFYjWBYz38//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//6BYz2BYz2HYzaHYzaHYzaHYzaHYzaHYzaFYjWHYzaF"
+			"YjWFYjWFYjWGYT6FYjWGYT6FYjWFYjWFYjWJZjn8//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//oFjPX1fOYBd"
+			"L4RgM4RgM4NeO4RgM4NeO4ViNYRgM4ViNYViNYZhPodjNoFjPYFjPfz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//ntcNolmOYhkN4lmOYhkN4hkN4hkN4hkN4ZhPodjNodj"
+			"NodjNoViNYViNYViNYZhPoZhPoViNZVsOZ1zQfz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+gWM9gWM9g147hGAz"
+			"g147hGAzhWI1hWI1hWI1hWI1h2M2h2M2h2M2iGQ3iGQ3fV85/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+eFo0gF0viWY5iWY5iWY5iWY5iWY5iWY5iWY5iWY5iGQ3iGQ3"
+			"iGQ3hmE+iGQ3hWI1hWI1hWI1iWY5pXc8/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78"
+			"//78//78//78//78//78//78//78//78//78//6BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2B"
+			"Yz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2B"
+			"Yz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz2BYz38//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//57XDaEYDOEYDOFYjWG"
+			"YT6FYjWFYjWHYzaHYzaHYzaHYzaGYT6IZDeJZjl4WjRzVi/8//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//5wUytwUyuJZjmJZjmJZjmJZjmJZjmJZjmJZjmJZjmJZjmJZjmJZjmJ"
+			"ZjmJZjmIZDeIZDeHYzaHYzawgEe4iFD8//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//p6CaoFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFj"
+			"PYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFj"
+			"PYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYFjPYBhRIFjPYFjPYFjPYFjPYFjPYFjPYFjPfz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//nNWL4ViNYZhPoViNYViNYdj"
+			"NohkN4ZhPohkN4hkN4hkN4hkN4lmOYlmOW1QKG1QKPz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//mZNLIlmOYxoPIlmOYlmOYlmOYxoPIlmOYlmOYlmOYlmOYlmOYlmOYlm"
+			"OYlmOYlmOYhkN4hkN7SFTLSFTPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+gWM9Zk0sZUszZEsqZEsqZEsqZEsqZUszZEsqZEsqZEsqZEsq"
+			"ZEsqZEsqZUszZk0saE8uZ001aVEwaVEwbk8ycFMrcFMrcFE0cFE0clI1c1YvclI1c1Q2dFU4dFU4"
+			"eFg7eFg7eFg7eFg7eFo0eVo9eVo9gF0vgVw5gVw5hGAzhGAzhGAzg147hGAzhWI1gWM9/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+Zk0shWI1h2M2h2M2h2M2hmE+iGQ3"
+			"iWY5iWY5iWY5iWY5iWY5iWY5iWY5jGg8ZEsq5eHj/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+Zk0sbVAok2o2jGg8jGg8jGg8jGg8jGg8iWY5jGg8iWY5iWY5iWY5iWY5iWY5"
+			"iWY5iWY5iWY5iGQ3tYpZ/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78"
+			"//78//78//78//78//78//6BYz2BYz1kSypkSyplSzNkSypkSyplSzNkSyplSzNlSzNlSzNlSzNl"
+			"SzNlSzNmTSxnTTVpUTBpUTBuTzJuTzJwUytwUTRyUjVyUjVyUjVyUjVzVDZzVi9zVi90VTh4WjR4"
+			"WDt4WDt5Wj15Wj14WjR5Wj2BXDmBXDmEYDOEYDOEYDOEYDODXjuFYjWGYT6BYz38//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//5mTSyFYjWHYzaIZDeIZDeIZDeJZjmJZjmJ"
+			"ZjmJZjmJZjmJZjmJZjmJZjmMaDxwUytwUyv8//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//5zVi+Oaj6TajaTajaMaDyOaj6MaDyTajaMaDyMaDyMaDyJZjmJZjmJZjmJZjmJ"
+			"ZjmJZjmJZjm5jl28kWH8//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//oFjPWRLKmVLM2RLKmRLKmRLKmRLKmVLM2RLKmVLM2VLM2RLKmVLM2ZN"
+			"LGdNNWdNNWlRMG5PMnBTK3BTK3BTK3BRNHJSNXJSNXJSNXNWL3NUNnNWL3RVOHhaNHhYO3hYO3hY"
+			"O3laPXlaPYBdL3tcNoFcOYRgM4RgM4RgM4RgM4RgM4RgM4ViNX1fOXtcNvz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//nNWL4hkN4hkN4lmOYlmOYlmOYlmOYlmOYxoPIlm"
+			"OYlmOYxoPIxoPJNqNoxoPIxoPIRgM/z//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//oBdL4RgM5VsOZNqNpNqNpVsOY5qPpNqNpNqNoxoPIxoPJNqNoxoPIxoPIlmOYxoPIlm"
+			"OYlmOYlmObqVYvz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+fV85fV85ZEsqZEsqZEsqZEsqZEsqZUszZUszZEsqZUszZUszZ001Z001bk8y"
+			"Z001bk8ybk8ycFMrcFMrcFE0clI1clI1c1Yvc1Q2c1Q2dFU4eFg7eFo0eFg7eFg7flo2eFo0eVo9"
+			"eVo9e1w2gVw5gF0vhGAzhGAzg147hWI1g147hWI1eFo0eFo04NbV/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+hGAziWY5iWY5iWY5iWY5iWY5iWY5iWY5jGg8jGg8k2o2"
+			"jGg8k2o2jmo+k2o2k2o2iWY5km1D/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+tJ6LiWY5lWw5lWw5lWw5lWw5lWw5k2o2k2o2k2o2jmo+jmo+k2o2jGg8jGg8jGg8jGg8jGg8"
+			"iWY5vplm2L+q/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78"
+			"//78//78//7Zz854WjRkSyplSzNlSzNlSzNkSyplSzNkSyplSzNlSzNlSzNnTTVnTTVuTzJpUTBw"
+			"UytwUTRwUTRwUTRwUTRyUjVyUjVzVDZ0VTh0VTh4WDt4WDt4WDt4WDt5Wj14WDt5Wj2AXS97XDaA"
+			"XS+EYDODXjuDXjuEYDOEYDOFYjWFYjVzVi9zVi/g1tX8//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//6TajaJZjmJZjmJZjmJZjmJZjmMaDyMaDyTajaOaj6TajaOaj6T"
+			"ajaVbDmVbDmVbDmZbzydc0H8//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//6VbDmVbDmVbDmVbDmVbDmVbDmVbDmVbDmVbDmVbDmVbDmTajaTajaOaj6TajaTajaMaDyMaDy9"
+			"nnC9nnD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//nNWL3BTK2VLM2RLKmVLM2RLKmVLM2RLKmVLM2ZNLGdNNWdNNWdNNWlRMGlRMG5PMnBT"
+			"K3BRNHBRNHJSNXJSNXJSNXRVOHRVOHhYO3haNHhYO3hYO3hYO3haNH5aNnlaPYBdL4BdL4RgM4Rg"
+			"M4NeO4NeO4ViNYZhPoViNW1QKGlRMPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//qV3PKV3PIlmOYlmOYlmOYxoPIxoPIxoPJNqNo5qPpNqNpVsOZVsOZVsOZVs"
+			"OZVsOZVsOZVsOap7QbqNZ/z//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//p1z"
+			"QaV3PJlvPJlvPJVsOZVsOZlvPJVsOZVsOZVsOZVsOZVsOZVsOZVsOZNqNpNqNpNqNpNqNoxoPL6Z"
+			"ZtzIufz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+aVEwbVAoZUszZEsqZUszZUszZUszZUszZUszZUszaE8uZ001aVEwbk8ycFMrcFMrcFMrclI1"
+			"clI1c1YvclI1c1Q2c1YveFg7eFg7eFo0eFg7eFo0eFo0eVo9flo2e1w2gF0vhGAzhGAzhGAzhGAz"
+			"hWI1hWI1hWI1Zk0sZk0s/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+sIBHsIBHjGg8jGg8jGg8k2o2k2o2k2o2k2o2lWw5lWw5lWw5lWw5lWw5lWw5lWw5"
+			"lWw5mW88tIVMtIVM/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+sIBH"
+			"mW88mW88mW88mW88mW88mW88mW88lWw5lWw5lWw5lWw5lWw5lWw5lWw5k2o2k2o2jmo+v5RkvJFh"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//5mTSxkSyplSzNkSypkSyplSzNlSzNlSzNoTy5nTTVuTzJpUTBwUytwUytwUTRyUjVwUTRzVi9y"
+			"UjVzVDZzVi94WDt4WDt4WjR4WDt4WDt4WjR4WjSAXS97XDaBXDmEYDOEYDOEYDOEYDOFYjWGYT6F"
+			"YjVqTSVmTSz8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//7z6+K0hUyMaDyMaDyMaDyTajaOaj6TajaVbDmVbDmVbDmVbDmVbDmVbDmZbzyZbzyZbzyZbzyZ"
+			"bzyZbzy3jFv8//78//78//78//78//78//78//78//78//78//78//78//78//78//60hUy0hUyZ"
+			"bzyZbzyZbzyZbzyZbzyZbzyZbzyZbzyZbzyVbDmVbDmVbDmVbDmVbDmVbDmVbDmTaja1iln8//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//mRL"
+			"KmRLKmVLM2RLKmVLM2VLM2ZNLGZNLGhPLmdNNW5PMm5PMm5PMnBRNHBRNHJSNXJSNXJSNXNUNnNU"
+			"NnRVOHhYO3haNHhYO3hYO3laPXlaPX5aNoFcOYFcOYRgM4RgM4RgM4RgM4ViNYViNYZhPm1QKHBT"
+			"K/z//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//rWK"
+			"WbeMW4xoPIxoPJNqNpNqNpVsOZVsOZVsOZVsOZVsOZlvPJlvPJlvPJlvPJlvPJlvPJlvPJlvPJlv"
+			"PLyRYb2SYvz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//r+UZLiIUJlvPJpx"
+			"PppxPppxPplvPJlvPJlvPJlvPJlvPJlvPJlvPJVsOZVsOZVsOZVsOZVsOZVsObSFTLSFTPz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+bVAo"
+			"ZUszZUszZUszZUszZUszaE8uZ001aVEwbk8ybk8ycFE0cFMrcFE0clI1clI1c1Q2c1Q2c1Q2eFg7"
+			"eFg7eFg7eFg7eVo9flo2eVo9gF0vgF0vgVw5hGAzhGAzhGAzhGAzhWI1hWI1c1Yvc1Yv/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+vZJijGg8"
+			"k2o2lWw5k2o2lWw5lWw5lWw5lWw5lWw5mW88mW88mW88mW88mW88mW88mnE+mnE+mnE+mnE+n3ZD"
+			"vplm/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+uY5dn3ZDnXNBnXNB"
+			"mnE+nXNBmnE+mW88mW88mW88mW88mW88mW88mW88mW88mW88lWw5lWw5n3ZDsIBH/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//5zVi9wUytk"
+			"SyplSzNlSzNmTSxoTy5nTTVuTzJuTzJwUytwUTRyUjVyUjVyUjVyUjVzVDZ0VTh0VTh4WDt4WDt4"
+			"WDt4WjR5Wj15Wj2AXS+BXDmEYDOEYDOEYDOEYDOFYjWGYT6FYjWAXS+EYDP8//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//7Eon7Eon6adFKadFKb"
+			"dVObdVObdVOdd1Wdd1Wfek+gelmgelmfek+gelmgelmgelmie1qleVKie1qfdkOdc0Gdc0G9nnC9"
+			"nnD8//78//78//78//78//78//78//78//78//78//78//78//78//69kmK6lWKdc0Gdc0Gdc0Gd"
+			"c0Gdc0Gdc0GacT6acT6ZbzyZbzyZbzyZbzyZbzyZbzyZbzyVbDmVbDmldzzy5+f8//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4A"
+			"APz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//oBdL4BdL2VLM2VL"
+			"M2dNNWdNNWdNNWlRMG5PMm5PMnBTK3BRNHBRNHNWL3JSNXNUNnNWL3hYO3RVOHhaNHhaNHhaNHha"
+			"NHlaPXlaPYBdL4FcOYBdL4RgM4RgM4RgM4ViNYViNYlmOZBxTPz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//sioesemgZp0Upt1U5t1U5t1U514"
+			"TZ13VaB6WaB6WZ96T596T596T6B6WaB6WaJ7Wql/Tal9Vql9VqN+U6l9Vql9VqyBUMCfe8Cfe/z/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//r6ZZp1zQZ1zQZ1zQZ1zQZ1z"
+			"QZ1zQZ1zQZ1zQZ1zQZpxPppxPppxPplvPJlvPJlvPJlvPJlvPJ1zQZpxPvz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+h2M2ZUszZUszZ001"
+			"Z001aVEwaVEwbk8ycFMrcFE0clI1c1YvclI1clI1c1Q2dFU4dFU4eFg7eFg7eFg7eFg7eFo0gF0v"
+			"gVw5gVw5hGAzimlNi2tOi2tOjm5Rjm5Rm3ZLm3ZL/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+0rSbwJ97o35Tm3VTnXdVm3VTnXhNoHpZoHpZ"
+			"oHpZoHpZpXlSpXlSoHpZontaqX9NqX1WqX1WqX1Wqn5Xqn5Xqn5Xq39Yq39Yq39YwJlv/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+vZ5wvZ5wn3ZDpXc8nXNBnXNBnXNB"
+			"nXNBnXNBnXNBnXNBnXNBnXNBmW88mnE+mW88mW88mW88mW88lWw5/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//6VbDmVbDlmTSxnTTVpUTBp"
+			"UTBpUTBuTzJwUTRwUTRwUTRyUjVyUjVzVDZ0VTh0VTh4WDt4WDt4WDt4WjSCYkaJaEyJaEyJaEyK"
+			"aU2La06La06La06NbFCOblGle0mle0n8//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//7Yv6rAmW+shlybdVOdd1WdeE2fek+gelmfek+fek+fek+g"
+			"elmgelmie1qpfVapfVapfVapfVapfVaqfleqfleqflerf1irf1irf1irf1i9kmK8kWH8//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//7Eon6le0mfdkOldzyldzyldzyfdkOd"
+			"c0Gdc0Gdc0Gdc0GacT6dc0Gdc0GacT6acT6ZbzyZbzyJZjmHYzb8//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//plvPGdNNWdNNWlRMG5PMnBT"
+			"K3BRNHBRNHJSNXJSNXJSNXJSNXNWL3RVOHRVOIVlSYJiRoVlSYVlSYloTIloTIloTIppTYtrTotr"
+			"TotrTo1sUI5uUayBUK6DUvz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//safdb+UZL+UZJt1U513VZ13VZ13VaB6WaB6WaB6WaB6WaB6WaJ7WqV5"
+			"Uql9Vql9Vql9Vqp+V6p+V6yBUKt/WKt/WKt/WKt/WKt/WKt/WKt/WKt/WLeMW/z//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//sKccsCZb66DUq6DUqt/WKl/TZ92Q51zQZ1z"
+			"QZ1zQZ1zQZ1zQZ1zQZ1zQZ1zQZpxPppxPplvPIdjNoRgM/z//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+pXc8pXc8Z001aVEwaVEwbk8ycFE0"
+			"cFMrcFE0clI1clI1e2BJgGFEgmJGhWVJgmJGhWVJhWVJiWhMiWhMiWhMiWhMimlNi2tOi2tOjWxQ"
+			"jm5Ru4lcw5t6/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+uI1cuI1ctolim3VTm3VTn3pPn3pPn3pPoHpZn3pPoHpZontaontaqX9NqX1WqX1W"
+			"qn5Xqn5Xqn5Xq39Yq39Yq39YroNSroNSq39Yr4VUroJbr4VUsYRdsYRdsYRd/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+5NDBvZdtq39YroJbq39YroNSq39Yq39Yq39Yqn5X"
+			"pXc8nXNBnXNBnXNBnXNBnXNBmnE+mnE+mW88eFo0hWVJ/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//7Yv6qwgEduTzJuTzJuTzJwUTRwUTRyUjV7"
+			"YEmAYUR7YEl7YEmAYUSCYkaCYkaFZUmFZUmFZUmJaEyJaEyKaU2JaEyKaU2La06La06Vb024jVy2"
+			"iWL8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//7Dm3qyhV6xhF2bdVObdVOfek+gelmgelmgelmfek+gelmie1qleVKpfVapfVasgVCqfleqfler"
+			"f1irf1irf1iug1Krf1iugluugluvhVSxhF2vhVSxhF2xhF2sgVCsgVD8//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//69kmKugluxhF2ugluvhVSrf1irf1iug1Krf1irf1is"
+			"gVCsgVCdc0Gdc0Gdc0GacT6dc0GacT5zVi9wUyv8//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//rSFTGlRMG5PMnNZQXZbRHhdRnhdRntgSYBh"
+			"RHtgSYJiRoJiRoVlSYVlSYVlSYVlSYloTIloTIloTIloTIppTYtrTotrTp13VbyRYb2Xbfz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//q6DUq6D"
+			"Up96T5t1U513VZ13VZ96T596T596T6B6WaJ7WqJ7Wql/Tal9Vql9Vqp+V6yBUKt/WKt/WKyBUKt/"
+			"WKt/WK6CW7GEXa6CW6+FVLGEXbGEXbGEXbGEXbKFXrKFXqV7ScWwnvz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//rmOXbeMW7GEXa+FVK+FVK+FVKt/WKt/WKt/WKt/WKt/WKt/"
+			"WKt/WKyBUKyBUKV5Up1zQZ1zQZpxPmZNLODW1fz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+vJFhvZJidltEdltEdltEeF1Ge2BJe2BJgGFEgGFE"
+			"gmJGgmJGhWVJgmJGhWVJhWVJiWhMiWhMiWhMimlNi2tOi2tOv5Rkv5Rk/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+qX1WqX9NnXhNm3VT"
+			"m3VTn3pPoHpZn3pPoHpZoHpZoHpZontaqX1WqX1WrIFQq39YrIFQq39Yq39Yq39Yq39Yr4VUsYRd"
+			"sYRdr4VUsYRdsYRdsYRdsoVes4hYs4ZfsoVes4Zfm3ZLm3ZL/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+sYRdsoVesYRdsYRdr4VUsYRdr4VUroJbroJbq39Yq39Yq39Y"
+			"q39Yq39YrIFQqn5XqX1WpXtJZEsqZk0s/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//7BlWV2W0R2W0R2W0R4XUZ7YEmAYUSAYUSAYUSCYkaC"
+			"YkaCYkaFZUmFZUmJaEyJaEyJaEyJaEyLa06La06OblG9l23n2c78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//6fek+fek+deE2bdVOdd1WdeE2g"
+			"elmgelmgelmleVKie1qleVKpfVapfVapfVasgVCsgVCrf1irf1iug1Krf1iugluxhF2vhVSxhF2x"
+			"hF2yhV6yhV6zhl+zhl+yhV6zhl+zhl+0h2C0h2CYc0j8//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//6sgVCpfVayhV6yhV6yhV6xhF2xhF2xhF2xhF2ugluuglurf1irf1ir"
+			"f1irf1isgVCpfVapfVafek94Xz/8//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//sCZb8CZb3hdRnhdRntgSXtgSYBhRHtgSYJiRoJiRoJiRoJi"
+			"RoVlSYVlSYloTIppTYppTYtrTotrTotrTsKccufZzvz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//pt2S5t2S5t2S5t1U5t1U596T596T596T6B6"
+			"WaB6WaJ7Wql9VqJ7Wql9Vqp+V6t/WKt/WKt/WKt/WKt/WKt/WK6CW7GEXbGEXbGEXbKFXrKFXrOG"
+			"X7OGX7OIWLSHYLWKWbWKWbSHYLuJXLuJXJJtQ5JtQ/z//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//rOTeZ13VbOGX7OGX7OGX7KFXrGEXbGEXa+FVLGEXa6CW66CW6t/WKt/WKt/"
+			"WKt/WKyBUKl9Vql9VntgSX9lRfz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+0rSbwpxyeF1GeF1Ge2BJe2BJe2BJgmJGgmJGhWVJgmJGhWVJhWVJ"
+			"hWVJiWhMiWhMimlNimlNi2tOxp91wJ97/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+lXBFlXBFmnRSm3VTnXdVnXdVoHpZoHpZoHpZoHpZpXlS"
+			"qX1WqX1WqX1WrIFQqn5Xq39Yq39Yq39YroJbroJbsYRdr4VUsYRdsYRds4hYs4Zfs4Zfs4ZftIdg"
+			"tYpZtIdgtolitoliu4lcu4lct4xbn3pPiWhM/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+mHNItYpZtIdgs4hYs4Zfs4ZfsoVesoVesYRdsYRdr4VUroJbq39YroNSq39Y"
+			"q39Yq39YqX1Wi2xHg2lJ/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//7Eon6WdlJ7YEl7YEl7YEl7YEmCYkaCYkaFZUmFZUmFZUmJaEyJaEyJ"
+			"aEyJaEyKaU2La06La07Eon78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//6LbEeLbEeadFKbdVObdVOdd1Wgelmgelmfek+gelmgelmleVKpfVaq"
+			"fleqflesgVCrf1iug1Krf1iugluvhVSvhVSxhF2xhF2yhV6yhV6zhl+zhl+0h2C1ilm0h2C2iWK2"
+			"iWK7iVy2iWK3jFu3jFu3jFu3jFuCYkbg1tX8//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//6SbUOIaUS7iVy1ilm1ilmziFiyhV6yhV6yhV6xhF2xhF2xhF2xhF2uglurf1irf1ir"
+			"f1iqfleqfleGbEz8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//semgcakgHtgSYBhRIBhRIBhRIBhRIJiRoVlSYVlSYVlSYVlSYhpRIloTIlo"
+			"TItrTotrTsemgcioevz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//ohpRIVlSZp0Upt2S5t1U513VZ96T6B6WaB6WaB6WaJ7WqV5Uql9Vql9VqyBUKp+"
+			"V6t/WK6DUqt/WK6CW66CW7GEXbGEXbGEXbOGX7OGX7SHYLWKWbSHYLuJXLaJYruJXLeMW7eMW7eM"
+			"W7eMW7iNXLiNXLiNXLaJYoBhRIBhRPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//oRmQLaJYruJXLuJXLSHYLSHYLOGX7OGX7KFXrKFXrGEXbGEXa6CW66CW6t/WKt/WKt/"
+			"WKyBUItxUpB2Vvz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+yKh6gGFEgGFEgGFEgmJGgmJGgmJGhWVJhWVJhWVJiWhMiWhMiWhMimlNi2tO"
+			"i2tOxqSA9fLt/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+hGZAgWM9mnRSm3VTm3VTm3VTnXhNoHpZoHpZn3pPo35TpXlSpXlSqX1Wqn5XrIFQq39Yq39Y"
+			"q39YroJbr4VUsYRdsYRdsoVesoVetIdgtIdgtIdgtIdgtoliu4lctolit4xbt4xbt4xbuI1cuI1c"
+			"uI1cuY5duY5duY5duo1ndlw8/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+gWM9fl5Bt4xbtolivIxUu4lctIdgtIdgs4ZfsoVesYRdsYRdsYRdroJbr4VUq39Yq39Yq39Y"
+			"qn5XkHZW/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//7Eon7Eon57YEmAYUSCYkaCYkaCYkaFZUmFZUmFZUmJaEyJaEyKaU2KaU2La06ScVXA"
+			"n3v8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//6AYUSA"
+			"YUSYclCadFKdeE2bdVOdd1Wfek+fek+fek+ie1qleVKpfVapfVaqflesgVCrf1iug1KvhVSuglux"
+			"hF2xhF2xhF2yhV6zhl+zhl+1ilm0h2C7iVy3jFu2iWK3jFu4jVy4jVy4jVy4jVy5jl25jl25jl26"
+			"jWe6jWe6j1+6j19zWjpxVj/8//78//78//78//78//78//78//78//78//78//78//78//78//7r"
+			"6ONzWjq3jFu2iWK3jFu7iVy7iVy0h2C0h2Czhl+zhl+yhV6yhV6xhF2xhF2uglurf1isgVCrf1iZ"
+			"fl+Zfl/8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//sKccoBhRIBhRIJiRoJiRoVlSYVlSYVlSYloTIloTIppTYppTYtrTotrTsKccsKccvz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//o94ZXZcPHNZQZhyUJt1"
+			"U5t2S513VZ14TZ96T6B6WaB6WaB6WaV5Uql9Vql9Vqp+V6yBUKt/WKt/WKt/WK6CW7GEXbGEXbGE"
+			"XbOIWLOGX7mIWrSHYLWKWbaJYruJXLeMW7eMW7iNXLiNXLmOXbmOXbqPX7mOXbqNZ7qNZ7uQYLuQ"
+			"YLqPX7uQYKN+U3hfP/z//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//nBX"
+			"N3ZcPLeMW7aJYreMW7eMW7aJYrSHYLWKWbOGX7KFXrOIWLGEXbGEXbGEXa6CW6t/WKt/WKSEX56E"
+			"ZPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+wJlvupRqgGFEgmJGgmJGgmJGhWVJhWVJiWhMiWhMiWhMi2tOi2tOi2tOvZdt0rSb/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+ybq1cVY/cVY/mHJQmHJQmnRSm3VT"
+			"nXdVnXhNn3pPn3pPoHpZontaqX9NqX1Wqn5Xqn5Xq39Yq39Yq39YroJbsYRdsYRdsYRdsoVes4Zf"
+			"tIdgtIdgu4lcu4lctolit4xbtoliuI1cuI1cuI1cuY5duo9fuo9fuo9fuo9fu5Bgu5Bgu5BgvJFh"
+			"vJFhvZJif2VFlHhh/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+j3hleF8/"
+			"uI1cuI1cuI1ct4xbt4xbtolitYpZtIdgtIdgsoVesYRdsYRdsYRdr4VUroJbq39Yq39Yoodn0r6w"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//7r"
+			"39nBlWWCYkaCYkaFZUmFZUmFZUmFZUmJaEyJaEyKaU2La06La06NbFC/lGT8//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//7JurV2W0R7YkKYclCbdkubdVObdVObdVOdeE2f"
+			"ek+gelmgelmgelmleVKpf02pfVasgVCsgVCrf1iug1KugluxhF2xhF2xhF2xhF2zhl+zhl+0h2C7"
+			"iVy7iVy2iWK3jFu4jVy2iWK4jVy6j1+5jl26j1+7kGC7kGC7kGC7kGC8kWG8kWG8kWG8kWG8kWG8"
+			"kWGQdlaLcVL8//78//78//78//78//78//78//78//78//78//78//78//78//78//57YkK5jl24"
+			"jVy4jVy4jVy3jFu2iWK3jFu7iVy1ilm0h2Czhl+xhF2xhF2xhF2vhVSuglurf1ini2yrj3D8//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//ryR"
+			"YYJiRoVlSYVlSYVlSYVlSYloTIloTIloTIppTYtrTotrTo1sULqPX/z//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//n9lRX9lRZhyUJhyUJhyUJp0Upt1U513VZ96T6B6WZ96"
+			"T6B6WaV5UqV5Uql9Vqp+V6t/WKt/WK6DUq+FVK+FVLGEXbGEXbKFXrOGX7OGX7SHYLuJXLaJYraJ"
+			"YreMW7iNXLiNXLiNXLqPX7qPX7qNZ7uQYLuQYLuQYLyRYbyRYbyRYbyRYb2SYr2SYr2SYr2SYr2S"
+			"Ypl+X+vf2fz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//n9lRX9lRbqPX7mO"
+			"XbaJYriNXLeMW7aJYraJYraJYrWKWbOGX7OGX7KFXrGEXbGEXa+FVKt/WKt/WK2Scvz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+uI1cuI1c"
+			"gmJGhWVJhWVJhWVJiWhMiWhMimlNimlNi2tOi2tOjWxQt4xb/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+i3FSmHJQmHJQm3ZLmnRSm3VTnXdVn3pPoHpZn3pPn3pPoHpZ"
+			"pXlSqX1Wqn5Xqn5Xq39YroNSq39YsYRdsYRdsYRdsYRdsoVes4hYtYpZu4lctolit4xbt4xbtoli"
+			"uY5duI1cuo9fuo9fu5Bgu5Bgu5BgvJFhvJFhvJFhvZJivZJivZJiv5Rkv5Rkv5Rkv5Rkv5Rkp4ts"
+			"p4ts/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+hmxMuo9fuY5duY5d"
+			"uI1cuI1ct4xbt4xbu4lcu4lctYpZtIdgs4ZfsYRdsYRdsYRdsYRdr4VUtJh4vZx3/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//61ilmCYkaF"
+			"ZUmFZUmFZUmJaEyJaEyKaU2La06La06NbFCOblGziFj8//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//6Zfl+Zfl+YclCbdkuadFKbdVOdd1Wdd1Wgelmgelmgelmie1qleVKp"
+			"fVaqflerf1irf1irf1iugluugluxhF2yhV6zhl+zhl+1ilm2iWK3jFu2iWK3jFu4jVy5jl25jl25"
+			"jl26j1+7kGC7kGC8kWG9kmK8kWG9kmK9kmK/lGS/lGS/lGS/lGS/lGS/lGS/lGS/lGS/lGS6mXT8"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//6LcVKLcVK7kGC6j1+5jl24"
+			"jVy4jVy3jFu2iWK3jFu1ilm1ilmziFizhl+yhV6xhF2xhF2ugluuglvEon78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//q+FVLOIWIVlSYVl"
+			"SYloTIloTIppTYppTYtrTotrTo1sUI5uUa6CW/z//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vj08KeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKuPcKuPcKuPcKuP"
+			"cKuPcKuPcK2Scq2Scq2Scq2Scq2ScrCUdbCUdbCUdbCUdbCUdbSYeLKYcLSYeLSYeLSYeLebfLeb"
+			"fLebfL2cd7ebfLebfLebfLebfMCfe7uff7uff72jer2jer2jesSifsSifsSifsSifsakgMioevz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//qeRfpB2VpV6Wpl+X5l+X5l+X56E"
+			"ZJ6EZKKHZ6eLbKeLbKuPcK2ScrCUdbSYeLebfMCfe8SifsSifsioesioevz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+xbCeroNShWVJiWhMiWhM"
+			"iWhMiWhMi2tOi2tOi2tOjWxQjm5RrIFQrIFQ/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+tJh4tJh4tJh4tJh4tJh4t5t8t5t8t5t8t5t8t5t8t5t8wJ97wJ97u59/"
+			"u59/u59/vaN6vqKCvqKCvaN6xKJ+xKJ+xKJ+x6aBxqSAyKh6yKh6yKh6yKh6yKh6yKh6yKh6yKh6"
+			"yKh6yKh6yKh6yKh6yKh6yKh6yKh6yKh6yKh6yKh6yKh6x6aByKh6yKh6yKh6yKh6/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+mX5fmX5fnoRknoRkoodnp4ts"
+			"p4tsq49wrZJysZdusphwupl0wJ97xKJ+xKJ+yKh6yKh6yKh6/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//6qfleJaEyJaEyJaEyJaEyK"
+			"aU2La06La06La06OblGOblGpfVapf038//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//qV5UqV7SYloTIloTIloTIppTYtr"
+			"TotrTo1sUI5uUY5uUZVvTaV7Sfz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+n3pPiWhMiWhMiWhMimlNi2tOi2tO"
+			"jWxQjm5RlW9NlW9NnXhN3Mi5/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//6bdkubdkuJaEyJaEyKaU2La06La06NbFCO"
+			"blGOblGOblGbdkuadFL8//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//phzSIloTIppTYtrTotrTotrTo5uUY5uUZVv"
+			"TZBxTJhyUJhzSPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+lXBFlXBFimlNi2tOi2tOjWxQjm5RlW9NlW9NkXBU"
+			"lW9NlXBFlXBF/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//6Vb02SbUOLa06La06La06NbFCOblGOblGVb02QcUyYclCY"
+			"clCLbEfg1tX8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//ohpRItrTotrTotrTo1sUI1sUI5uUZVvTZBxTJhyUJhyUIpp"
+			"TYhpRPXy7fz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+iWhMhWVJi2tOi2tOjm5Rjm5RlW9NlW9NkHFMmHJQmHJQmHJQhWVJ"
+			"iGlE/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//6FZUmLa06La06OblGOblGOblGVb02Vb02YclCYclCYclCadFKEZkCC"
+			"Yka8raj8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//oFjPYFjPYtrTo1sUI5uUZVvTZVvTZVvTZhyUJhyUJhyUJp0Upt2S4FjPYFj"
+			"PYFjPfz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+k3xpfV85jWxQjm5Rjm5RlW9NlW9NlW9NmHJQmHJQmHJQmnRSmnRSm3VTmHNIfl5B"
+			"eF8/eF8//P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//54Xz+FZUmOblGOblGVb02QcUyVb02YclCYclCYclCadFKbdVObdVOdd1Wfek92XDx2"
+			"W0R2W0R2XDx7YkL8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//nNZQXNZQY5uUY5uUZVvTZVvTZVvTZhyUJhyUJt2S5t2S5t1U5t1U514TZ96T6B6WZ96T4Rm"
+			"QHNZQXNZQXNZQXNZQXNZQXNZQXNaOnNaOnNZQXNZQXNZQXNaOnNaOnNaOnFWP3NaOnNaOnNaOnNa"
+			"OnFWP3FWP3NaOnFWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FWP3FW"
+			"P3FWP3FWP3FWP3FWP3BXN3FWP3FWP3BXN3FWP3FWP3FWP3FWP3FWP3BXN3FWP3FWP3BXN3BXN3NZ"
+			"QXNZQXNZQXNaOnNZQXNaOnZcPHNZQXNZQXZcPHZcPHZcPHZcPHZcPHZcPHZcPHZcPHZcPHZcPHZc"
+			"PHZcPHZbRHhfP3hfP3ZbRHZbRHhfP3hfP3hfP3ZbRHhfP3hfP3hfP3hfP3hfP3hfP3hfP3hfP3ti"
+			"Qvz//vz//vz//vz//vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+cVY/gGFEjm5Rjm5RlW9NmHJQmHJQmHJQm3ZLm3ZLm3ZLnXdVnXdVn3pPoHpZn3pPontaqX1W"
+			"qX1Wqn5XrIFQgGFEcVY/cFc3cVY/cVY/cFc3cFc3cVY/cFc3cVY/cVY/cFc3c1o6cVY/cFc3c1lB"
+			"c1o6c1lBc1o6c1lBc1o6c1lBdlw8dlw8c1lBc1lBdlw8c1lBc1lBdlw8dlw8dlw8dltEdltEdlw8"
+			"dlw8dlw8dltEdltEeF8/eF8/eF8/dltEeF8/eF8/dltEeF8/eF8/eF8/eF8/eF8/eF8/eF8/eF1G"
+			"e2JCe2JCe2JCe2JCe2JCe2JCe2JCe2JCe2JCe2JCe2BJe2JCe2JCe2JCe2JCe2JCe2JCe2JCe2JC"
+			"e2JCf2VFe2JCf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VFf2VF/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//71"
+			"8u1zWjqOblGVb02Vb02YclCYclCYclCYclCadFKbdVObdVOdd1Wgelmgelmgelmie1qpfVapfVaq"
+			"flesgVCrf1iugluugluxhF2xhF2yhV6zhl+0h2C7iVy2iWK3jFu4jVy4jVy6j1+6j1+7kGC8kWG8"
+			"kWG9kmK/lGS/lGTBlWW9l229l23AmW/AmW/AmW/CnHLCnHLCnHLCnHLCnHLCnHLAn3vEon7Eon7E"
+			"on7Eon7GpIDGpIDGpIDGpIDHpoHGpIDGpIDGpIDEon7Do3bEon7Eon7Eon7An3vAn3vCnHLCnHLC"
+			"nHLCnHLCnHLAmW/AmW/AmW+9l229l229l22/lGS/lGS/lGS9kmK8kWG8kWG7kGC6j1+5jl25jl24"
+			"jVy3jFu7iVy7iVy1ilmzhl+yhV6xhF2xhF2rf1irf1irf1irf1iqflepfVapfVaGbEyGbEz8//78"
+			"//78//78//78//78//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//nhf"
+			"P3hfP45uUZVvTZVvTZhyUJhyUJt2S5t1U5t2S5t1U514TaB6WaB6WaB6WaJ7Wql9Vql9VqyBUKt/"
+			"WKt/WK+FVLGEXa+FVLKFXrOGX7OGX7WKWbuJXLeMW7eMW7iNXLmOXbqPX7uQYLuQYLyRYb2SYr2S"
+			"Yr+UZL+UZLqUar2Xbb2Xbb2XbcCZb8CZb8KccsKccsKccsKccsKccsCfe8Cfe8SifsSifsSifsSi"
+			"fsSifsakgMakgMioesioesemgcioesakgMakgMSifsSifsSifsSifsCfe8Cfe8KccsKccsKccsKc"
+			"csKccsCZb8CZb8CZb8CZb72Xbb2XbcGVZb+UZL+UZL2SYr2SYryRYbuQYLuQYLmOXbiNXLiNXLeM"
+			"W7aJYruJXLSHYLOIWLKFXrKFXrGEXa6CW6t/WKt/WKt/WKl9Vql9Vql9VpB2VpB2Vvz//vz//vz/"
+			"/vz//vz//vz//gAA/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+f2VF"
+			"f2VFkHFMmHJQmHJQmHJQmHJQm3VTm3VTm3VTnXdVn3pPoHpZoHpZpXlSqX1WqX1Wqn5Xq39Yq39Y"
+			"roJbroJbsYRdsoVes4ZftIdgtIdgu4lctolitoliuI1cuY5duo9fu5Bgu5BgvJFhvZJivZJiv5Rk"
+			"v5RkupRqwZVlvZdtvZdtwJlvwJlvwpxywpxywpxywpxywpxywpxywJ97wJ97xKJ+xKJ+xKJ+xqSA"
+			"xqSAx6aByKh6x6aBx6aByKh6x6aBxqSAxKJ+xKJ+xKJ+xKJ+wJ97wJ97wpxywpxywpxywpxywpxy"
+			"wpxywJlvwJlvvZdtvZdtwZVlupRqv5Rkv5RkvZJivZJivJFhu5Bguo9fuY5duI1cuI1ct4xbtoli"
+			"tolitYpZs4hYs4hYsYRdsYRdroJbq39Yq39Yq39Yqn5XqX1WqX1WoHpZmX5f+PTw/P/+/P/+/P/+"
+			"/P/+/P/+AAD8//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//6GbEyG"
+			"bEyYclCYclCYclCYclCbdVObdVOdd1WdeE2gelmfek+gelmleVKpfVapfVaqflesgVCrf1ivhVSv"
+			"hVSxhF2yhV6zhl+zhl+0h2C2iWK2iWK4jVy4jVy5jl26jWe6j1+7kGC8kWG9kmK9kmK/lGS/lGTB"
+			"lWW9l229l23AmW/AmW/AmW/CnHLCnHLCnHLCnHLCnHLAn3vAn3vAn3vEon7Eon7Eon7GpIDGpIDH"
+			"poHIqHrIqHrHpoHIqHrHpoHGpIDEon7Do3bEon7Eon7An3vAn3vCnHLCnHLCnHLCnHLCnHLAmW/A"
+			"mW/AmW+9l229l229l22/lGS/lGS/lGS9kmK8kWG8kWG7kGC7kGC5jl24jVy4jVy3jFu2iWK2iWK0"
+			"h2Czhl+ziFixhF2xhF2uglurf1irf1irf1ipfVapfVapfVajflOehGSehGT8//78//78//78//78"
+			"//4AAPz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//pB2VpB2"
+			"VpBxTJhyUJhyUJp0Upt2S5t1U514TZ96T596T6B6WaJ7Wql9Vql9Vqp+V6t/WKt/WK6CW66CW7GE"
+			"XbKFXrOGX7SHYLSHYLuJXLaJYraJYriNXLmOXbqPX7uQYLuQYLyRYbyRYb2SYr+UZL+UZMGVZb2X"
+			"bb2Xbb2XbcCZb8CZb8CZb8KccsKccsKccsCfe8Cfe8Cfe8Cfe8SifsSifsOjdsakgMakgMemgcio"
+			"esemgcemgcemgcemgcSifsSifsOjdsSifsSifsCfe8Cfe8KccsKccsKccsKccsKccsKccsCZb8CZ"
+			"b72Xbb2Xbb2XbcGVZb+UZL+UZL2SYr2SYryRYbuQYLuQYLmOXbmOXbmOXbeMW7aJYraJYrWKWbOG"
+			"X7KFXrGEXa+FVKt/WKt/WKt/WKt/WKp+V6l9VqV5UqN+U596T6eLbPz//vz//vz//vz//vz//gAA"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+mX5f"
+			"lXpam3ZLm3VTnXhNnXdVnXdVn3pPoHpZoHpZpXlSqX1WqX1WrIFQq39Yq39Yq39YroJbsYRdsYRd"
+			"s4Zfs4ZftYpZtolit4xbt4xbuI1cuY5duo1nu5Bgu5BgvZJivJFhvZJiv5Rkv5Rkv5RkvZdtvZdt"
+			"vZdtwJlvwJlvwpxywpxywpxywpxywpxywJ97wJ97wJ97xKJ+xKJ+xKJ+xKJ+xqSAxqSAyKh6x6aB"
+			"x6aBxqSAxqSAxqSAxqSAxKJ+xKJ+xKJ+wJ97xp91wJ97wpxywpxywpxywpxywJlvwJlvwJlvvZdt"
+			"vZdtvZdtwZVlv5Rkv5RkvZJivZJivJFhu5Bgu5BguY5duI1cuI1ct4xbtoliu4lctYpZs4ZfsoVe"
+			"sYRdsYRdroJbq39Yq39YrIFQqn5XqX1WqX1WoHpZpXlSrZJyrZJy/P/+/P/+/P/+/P/+AAD8//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//6ehGSe"
+			"hGSehGSehGSdd1WdeE2fek+gelmgelmleVKpfVapfVaqflesgVCrf1irf1iugluxhF2xhF2zhl+z"
+			"hl+0h2C7iVy2iWK3jFu4jVy5jl25jl26j1+7kGC8kWG8kWG9kmK/lGS/lGTBlWXBlWW9l229l23A"
+			"mW/AmW/AmW/CnHLCnHLCnHLCnHLCnHLGn3XEon7Eon7Eon7Eon7Eon7Eon7GpIDGpIDGpIDIqHrG"
+			"pIDGpIDGpIDEon7Eon7Eon7Eon7An3vGn3XCnHLCnHLCnHLCnHLCnHLAmW/AmW/AmW/AmW+9l229"
+			"l22/lGS/lGS/lGS9kmK9kmK8kWG7kGC7kGC5jl24jVy4jVy3jFu2iWK7iVy1ilm5iFqziFixhF2v"
+			"hVSuglurf1irf1irf1iqflepfValeVKie1qfek+6mXS3m3z8//78//78//78//4AAPz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz/"
+			"/vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//vz//tjK"
+			"v6eLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKeLbKuPcKuPcKuPcKuPcKeL"
+			"bKuPcKuPcKuPcKuPcKuPcKuPcKuPcKuPcKuPcKuPcK2Scq2Scq2Scq2Scq2Scq2Scq2Scq2Scq2S"
+			"cq2Scq2Scq2ScrCUdbCUdbCUdbCUdbCUdbKYcLCUdbCUdbCUdbCUdbCUdbKYcLSYeLSYeLSYeLSY"
+			"eLSYeLSYeLqZdLSYeLSYeLebfLSYeLSYeLqZdLqZdLebfLebfLebfLebfLebfLebfLebfL2cd7eb"
+			"fL2cd7ebfLebfMCfe8Cfe7ebfLuff8Cfe7uff7uff7uff7uff7uff7uff72jesCfe76igr6igr6i"
+			"gsSifr6igsSifsSifsSifsSifsSifr2jesSifsSifvPr4vz//vz//vz//gAA/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+/P/+"
+			"/P/+/P/+/P/+69/Z3Mi53Mi50MK53Mi52Mq/2Mq/2Mq/2Mq/2Mq/2Mq/2Mq/3Mi52Mq/2Mq/2Mq/"
+			"3Mi52Mq/2Mq/3Mi53Mi52Mq/2Mq/2Mq/2Mq/3Mi53Mi53Mi52Mq/3Mi53Mi53Mi53Mi53Mi52Mq/"
+			"3Mi52Mq/2Mq/2Mq/4My94My94My94My92Mq/2Mq/2Mq/2Mq/2Mq/4My92Mq/2Mq/2Mq/4My92Mq/"
+			"2Mq/2Mq/2Mq/2Mq/2Mq/5NDB5NDB2Mq/5NDB5NDB5NDB2Mq/5NDB2Mq/2Mq/39HF5NDB5NDB5NDB"
+			"39HF39HF5NDB5NDB5NDB39HF39HF5NDB5NDB39HF39HF5NDB39HF5NDB39HF5NDB39HF39HF39HF"
+			"5NDB39HF5NDB39HF39HF39HF39HF39HF5NDB/P/+/P/+/P/+/P/+AAD8//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78//78"
+			"//78//78//78//78//78//78//78//78//78//78//78//4AAAtUZHhQTkdJbWFnZYlQTkcNChoK"
+			"AAAADUlIRFIAAACWAAAAaAgDAAAAJEf5uQAAAARnQU1BAACxjwv8YQUAAAMAUExURQwjURUhUCUv"
+			"WjM9ZCpLZCVNajNLZSxNZihQbTVNZy5PaDJPbjBRaUBMbitTcDFSazRRcDVSci9WczZUczhVdDFY"
+			"djdXcDlXdj9WcTRaeDtYeDZafjpacy9dgEFZcz1aeTZcezxcdj5bezlcgTFfgkRbdk1ZfDNghDlf"
+			"fTtegz9feEZdeEFefjVihTZjhz5hhkJiezdkiElge0RhgD1jgUZigjlmiTpni0Vlf0BmhEdkhDxo"
+			"jEllhTZqkzdrlEpnhz5qjkRpiElpgzlslUNqj0xoiU1pijtul1Npg0dsi0Ntkkxshk5rizxvmV9n"
+			"hVBsjT5xmkVwlT9ym1Fujk1vlUxxkEFznVJxi1RwkUhzmFVxklBymDx3pUN2n1J0mkt2m1N1m1J2"
+			"llZ2kE14nUF7qlV3nUl7pU96n1J5pVd5n1Z6mm10k2F4lFp6lWV4j1l6oEh+tFR8qFp7okeAsE1/"
+			"qVN+o1Z9qVl+nld+ql9+mWl8k1CBrFh/q1mArFKDrkyFtFuCrlSFr1yDr3GAkl+EpFWGsWqCnl2E"
+			"sWSEnlCIuFyGrF6FsliIs3GDm1+Gs1qIuWCHtGeHomqGqFmKtVyJu3iEnVSMvGKJtluMt2aLq2GM"
+			"sVyNuGuKrmyLp12OuWWMuXWKo1+PunuKnGeNumCQu2aQtmGRvHCPq2KSvWKVumSUv3KSrWqUunGS"
+			"umWVwX6Rp3WUsHmTs4mQpW6XsW2XvWaZvnCYsnWWvm+ZwHiYtHSZunuXuoCXtGmdwoaXrXKcwnyb"
+			"t3CevXecvXqbw3OdxHSexXWfxnufwH+fu3yhwouetHajw3qjvX2hyX6ixIKivpaesmqn34Ckxomj"
+			"xIGmx3qoyH+owoioxJ2kuZenunav4ZCtzKitvJ6wxaiwxYC55Zu00oy+5ZO95aK827W6yaq/2LC+"
+			"0r/AyrnC0KfL6rnI3MfH0r/K2L3M4MHQ5LTU8MXR387P2dXW4M7Z58ng8tnf6+Ph5eXi5+Po69zp"
+			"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"
+		)
+	)
+	(sheet
+		(at 104.14 68.4022)
+		(size 43.18 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1)
+		)
+		(uuid "58611f5b-27df-439c-aa10-17ba921c6a61")
+		(property "Sheetname" "U_PMIC"
+			(at 104.14 65.8622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PMIC.kicad_sch"
+			(at 104.14 68.4022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "PMIC_WAKEUPn" input
+			(at 147.32 78.5622 0)
+			(uuid "6754fdd3-2667-495d-a9e0-3903103f03c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NRST" input
+			(at 147.32 93.8022 0)
+			(uuid "c5a5a75d-b274-4a5a-8ea2-8360dfdb4dfa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C7.SCL" bidirectional
+			(at 147.32 83.6422 0)
+			(uuid "373abfde-475a-4fc4-b3ab-fc3bba1f0f15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_ON" input
+			(at 147.32 73.4822 0)
+			(uuid "8bfba066-6b08-4a7a-8d9a-869e2161345a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_CPU_ON" input
+			(at 147.32 76.0222 0)
+			(uuid "1c8a9380-df96-428c-ab5c-c12f9035abfa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NRSTC1MS" input
+			(at 147.32 91.2622 0)
+			(uuid "c612f700-4bb9-4350-83dc-70bdd2badea0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C7.SDA" bidirectional
+			(at 147.32 86.1822 0)
+			(uuid "b3b5305a-4b7f-40a2-87a4-dc5f0f0ee322")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MP257_WAKEUP" output
+			(at 147.32 70.9422 0)
+			(uuid "f848e0be-436b-4f5f-8bc5-23f3f6a4c9d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STM32MP25XXAK_LPDDR4"
+				(path "/6b10c8ef-4122-4161-990e-07ea3da37922/62d908a1-699c-4ed5-9853-bc54a9b6bc25"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 48.0822)
+		(size 43.18 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1)
+		)
+		(uuid "6b8c783d-d2ad-4748-a8b1-9baf4a141a43")
+		(property "Sheetname" "U_STM32MP25XXAK Power"
+			(at 104.14 45.5422 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32MP25XXAK Power.kicad_sch"
+			(at 104.14 48.0822 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "STM32MP25XXAK_LPDDR4"
+				(path "/6b10c8ef-4122-4161-990e-07ea3da37922/62d908a1-699c-4ed5-9853-bc54a9b6bc25"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 43.0022)
+		(size 45.72 190.5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1)
+		)
+		(uuid "a019000f-321b-464d-a3b0-67fe25b1bfda")
+		(property "Sheetname" "U_STM32MP25XXAK I_Os"
+			(at 190.5 40.4622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32MP25XXAK I_Os.kicad_sch"
+			(at 190.5 43.0022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "NRST" bidirectional
+			(at 190.5 93.8022 180)
+			(uuid "3ddbfe2f-c076-406e-beff-3e031dec3bf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_ON" output
+			(at 190.5 73.4822 180)
+			(uuid "b4b669b8-53e0-4de0-87fc-c13066c803ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRSTC1MS" bidirectional
+			(at 190.5 91.2622 180)
+			(uuid "81700ebb-69e2-4c24-9e51-e1ec6738f189")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C7.SDA" bidirectional
+			(at 190.5 86.1822 180)
+			(uuid "753ca5e5-0693-4fde-b449-5009f60823f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C7.SCL" output
+			(at 190.5 83.6422 180)
+			(uuid "72be91cb-70c4-42ac-86ec-ef684358293b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_CPU_ON" output
+			(at 190.5 76.0222 180)
+			(uuid "c32c67fe-8796-4e64-92aa-453b075d176a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MP257_WAKEUP" input
+			(at 190.5 70.9422 180)
+			(uuid "43c283b8-ae55-4c45-9719-a2caf014a929")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PMIC_WAKEUPn" output
+			(at 190.5 78.5622 180)
+			(uuid "b4f4e0d4-c10d-4f6a-af8b-03056e77eec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "eMMC{eMMC}" passive
+			(at 236.22 225.8822 0)
+			(uuid "973578ce-09cd-4172-82d9-d4b1a68266f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STM32MP25XXAK_LPDDR4"
+				(path "/6b10c8ef-4122-4161-990e-07ea3da37922/62d908a1-699c-4ed5-9853-bc54a9b6bc25"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 274.32 48.0822)
+		(size 43.18 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1)
+		)
+		(uuid "d1691a4d-316d-41de-bb1f-6394afdcb037")
+		(property "Sheetname" "U_LPDDR4"
+			(at 274.32 45.5422 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LPDDR4.kicad_sch"
+			(at 274.32 48.0822 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "STM32MP25XXAK_LPDDR4"
+				(path "/6b10c8ef-4122-4161-990e-07ea3da37922/62d908a1-699c-4ed5-9853-bc54a9b6bc25"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 274.32 218.2622)
+		(size 43.18 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1)
+		)
+		(uuid "d530acc3-9b3f-4d50-bd13-72d76714dbdb")
+		(property "Sheetname" "U_eMMC"
+			(at 274.32 215.7222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "eMMC.kicad_sch"
+			(at 274.32 218.2622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "eMMC{eMMC}" passive
+			(at 274.32 225.8822 180)
+			(uuid "28288054-bab6-4f90-847d-b2692dbc92c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRSTC1MS" input
+			(at 274.32 228.4222 180)
+			(uuid "cb905ecf-e449-4028-bc8a-02f79c7a3c4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "STM32MP25XXAK_LPDDR4"
+				(path "/6b10c8ef-4122-4161-990e-07ea3da37922/62d908a1-699c-4ed5-9853-bc54a9b6bc25"
+					(page "7")
+				)
+			)
+		)
+	)
+)
